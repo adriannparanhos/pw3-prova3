@@ -1,0 +1,16 @@
+{
+  "name": "pw2-prova3",
+  "version": "1.0.0",
+  "description": "Servidor backend com Node, Express e JWT para gerenciamento de alunos (Avaliação 3)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
